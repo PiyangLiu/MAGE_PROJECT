@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite the associated arXiv preprint and this software release when using these materials."
+title: "A finite-support convex Massieu approximation for global phase equilibrium"
+type: software
+authors:
+  - family-names: Liu
+    given-names: Piyang
+  - family-names: Zhang
+    given-names: Kai
+  - family-names: Sun
+    given-names: Shuyu
+  - family-names: Yan
+    given-names: Xia
+  - family-names: Yao
+    given-names: Jun
+abstract: "Python implementations and frozen finite-support Massieu representations for reproducing the equilibrium benchmarks, supplementary analyses and fully implicit ternary flow results associated with arXiv:2611.35026."
+repository-code: "[https://github.com/PiyangLiu/MAGE_NC]"
+url: "https://arxiv.org/abs/2611.35026"
+license: MIT
