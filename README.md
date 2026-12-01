@@ -73,7 +73,7 @@ python -B supplementary_tables.py --out tables
 
 ## Data access
 
-The complete numerical data archive is supplied in the accompanying Zenodo Dataset record. Dataset DOI: `[TO_BE_FILLED_ZENODO_DATA_DOI]`.
+The complete numerical data archive is supplied in the accompanying Zenodo Dataset record. Dataset DOI: 10.5281/zenodo.24095790.
 
 ## Citation
 
