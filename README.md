@@ -81,9 +81,9 @@ Please cite the arXiv preprint and this software release when using these materi
 
 > Liu, P., Zhang, K., Sun, S., Yan, X. & Yao, J. A finite-support convex Massieu approximation for global phase equilibrium. arXiv:2611.35026 (2026). https://arxiv.org/abs/2611.35026
 
-GitHub repository URL: `[https://github.com/PiyangLiu/MAGE_NC]`  \  
-Code DOI: `[10.5281/zenodo.24097456]`  \  
-Data DOI: `[10.5281/zenodo.24095790]`
+GitHub repository URL:[https://github.com/PiyangLiu/MAGE_PROJECT]
+Code DOI: [10.5281/zenodo.24097456]
+Data DOI: [10.5281/zenodo.24095790]
 
 ## Licences
 
