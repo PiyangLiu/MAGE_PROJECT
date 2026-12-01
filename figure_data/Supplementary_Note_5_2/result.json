@@ -1,0 +1,14 @@
+{
+  "space_time_states": 558,
+  "phase_state_match_fraction": 1.0,
+  "phase_state_mismatches": 0,
+  "phase_events_MAGE": 24,
+  "phase_events_PR": 24,
+  "phase_event_step_cell_transition_identity": true,
+  "pressure_relative_error_mean": 0.000614553420019632,
+  "pressure_relative_error_max": 0.005473038353982113,
+  "composition_absolute_error_mean": 0.0007498110280816469,
+  "composition_absolute_error_max": 0.08073505801519454,
+  "gas_saturation_absolute_error_mean": 0.001258766903854931,
+  "gas_saturation_absolute_error_max": 0.014065805964270095
+}

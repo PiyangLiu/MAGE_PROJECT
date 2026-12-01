@@ -1,0 +1,11 @@
+{
+  "first_use_wall_s": 21.50612899987027,
+  "raw_s": 10.87177039985545,
+  "preselection_s": 0.9252725001424551,
+  "selection_and_export_s": 5.177954599959776,
+  "trajectory_s": 4.53113149991259,
+  "raw_draws": 2417,
+  "phase_matches": 552,
+  "events": 24,
+  "max_residual": 1.2212485424075987e-07
+}

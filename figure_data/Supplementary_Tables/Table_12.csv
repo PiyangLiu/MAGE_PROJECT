@@ -1,0 +1,7 @@
+component,critical_temperature_K,critical_pressure_MPa,acentric_factor
+CH4,190.564,4.5992,0.01142
+C2H6,305.322,4.872,0.0995
+C3H8,369.83,4.248,0.1523
+nC4,425.125,3.796,0.2002
+nC5,469.7,3.37,0.2515
+nC6,507.6,3.025,0.3013

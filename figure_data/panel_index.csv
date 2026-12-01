@@ -1,0 +1,65 @@
+panel_or_note,source_file,columns_or_keys,quantity
+2a,Figure2/coexistence_reference_grid.csv,P_Pa x_reference y_reference x_MAGE y_MAGE,Four equilibrium curves and low-pressure inset at 45 reference pressures
+2b,Figure2/binary_branch_errors.csv,branch phi_relative_error,Half-density and quartiles of relative potential error
+2c,Figure2/binary_branch_errors.csv,branch concentration_relative_error,Half-density and quartiles of relative density-vector error
+2d,Figure2/coexistence_midpoints.csv,P_Pa pressure_gap_at_reference_dual_Pa,Branch pressure gap at 44 midpoint pressures
+2e,SupportCount/errors_by_size.csv,model total_supports branch composition_MAE,Midpoint endpoint MAE versus total supports
+3a,Figure3/five_isotherms.csv,T_K P_Pa x_reference y_reference x_MAGE y_MAGE,Five PR and MAGE coexistence isotherms
+3b,Figure3/coexistence_grid.csv,T P_Pa x_reference x_MAGE y_reference y_MAGE,Larger absolute endpoint error on the interleaved grid
+3c,Figure3/noniso_branch_errors.csv,T_K branch energy_absolute_error_J_mol,Mean absolute energy error by temperature
+3d,Figure3/noniso_branch_errors.csv,T_K branch concentration_relative_error,Mean relative density-vector error by temperature
+4a,Figure4/gerg_random.csv,state_index pressure_Pa z_CO2 z_CH4 z_nC4 mage_class mage_beta,Projected MAGE phase map for 5000 independent feeds
+4b,Figure4/gerg_random.csv,reference_class reference_beta mage_beta beta_absolute_error,Vapour fractions on 3963 GERG two-phase feeds
+4c,Figure4/gerg_branch_errors.csv,branch phi_relative_error concentration_relative_error,Branch medians and 5th–95th percentiles
+4d,Figure4/lle_free_energy.csv,composition_x reduced_free_energy,Reduced free energy and common tangent
+4d–e,Figure4/lle_classification.csv,P_Pa x_reference y_reference x_MAGE y_MAGE,Coexisting liquid compositions and signed endpoint errors
+5a–b,Figure5/pointwise.csv,time_s_pr dt_s_pr stage_pr cell S_pr S_mage,Injection schedule and cell 1 saturation
+5c–d,Figure5/pointwise.csv,accepted_step dt_s_pr time_s_pr cell phase_pr phase_mage,PR and MAGE phase labels over the six cells
+5e,Figure5/pointwise.csv,P_relative_error z_CH4_abs_error z_CO2_abs_error z_nC4_abs_error S_abs_error,Empirical cumulative distributions over the primary schedule
+5f,Figure5/operation_counts.csv,operation count,Flash calls and thermodynamic evaluations
+S1a–c,Supplementary_Figure_1/maximum_errors.csv,time_s P_relative_error composition_abs_error S_abs_error,Maximum error over the six cells
+S2a–b,Supplementary_Note_2/lle_error_bound.csv,M potential_bound max_measured lambda_directional delta_max smoothing_bound,LLE potential bound and its terms
+S3a–b,Supplementary_Note_3/support_distances.csv,nearest_distance_0 nearest_distance_1,Test-to-support distances
+S4a–b,Figure4/gerg_random.csv,pressure_Pa reference_class beta_absolute_error liquid_absolute_error_CO2 liquid_absolute_error_CH4 liquid_absolute_error_nC4 vapor_absolute_error_CO2 vapor_absolute_error_CH4 vapor_absolute_error_nC4,Pressure-dependent vapour-fraction and largest composition errors
+S5a,SupportCount/coexistence_by_size.csv,total_supports P_Pa x_reference x_MAGE y_reference y_MAGE,Larger endpoint error for three support counts
+S5b–d,SupportCount/errors_by_size.csv,total_supports model branch mean_relative_potential_error mean_relative_concentration_error composition_MAE,Error along the support sequence
+S6a–b,Figure5/MAGE_nonlinear_steps.csv,accepted_step time_s nfev phase_events,MAGE function evaluations for all and event steps
+S6a–b,Figure5/PR_nonlinear_steps.csv,accepted_step time_s nfev phase_events,PR function evaluations for all and event steps
+S7a,Figure2/binary_classification.csv,z x_reference y_reference x_MAGE y_MAGE reference_label predicted_label,Binary feed phase counts
+S7b,Figure3/noniso_classification.csv,z x_reference y_reference x_MAGE y_MAGE reference_label predicted_label,Nonisothermal feed phase counts
+Note 3,Figure4/gerg_sample_statistics.csv,sample feeds two_phase_feeds matching_labels strict_closures two_phase_beta_MAE two_phase_beta_max,GERG equilibrium sample statistics
+Note 3,Figure4/gerg_tie_line_coordinates.csv,state_index point eta_T eta_CO2 eta_CH4 eta_nC4,Common tangent coordinates at the largest vapour-fraction error
+Note 3,SupportCount/support_counts_and_smoothing.csv,total mean_deficit_0 mean_deficit_1 mean_abs_deficit_difference,Effect of the branch smoothing deficits
+Note 4,FlowTiming/flow_timing.csv,schedule method pair wall_s cpu_s,Paired trajectory timings
+Note 4,FlowTiming/smoothing_sensitivity.csv,method scale_multiplier accepted_step nonlinear_iterations nfev residual_max,Smoothing scale and nonlinear iterations
+Note 5.1,Supplementary_Note_5_1/brine_confirmation.csv,phase_match residual_pressure_Pa residual_composition,Tie-line feed classification and closure
+Note 5.2,Supplementary_Note_5_2/pointwise.csv,cell accepted_step phase_match,Alternate flow trajectory
+Note 6,Supplementary_Note_6/six_component.csv,phase_reference phase_MAGE phase_match,Stable branch at fixed chemical potentials
+Note 7,Supplementary_Note_7/dimension_control.csv,dim identical_indices gradient_rel_mean,Embedding invariance
+Note 6,Supplementary_Note_6/verified_benchmark.json,median_us_per_query,Compiled single-process timings on the same queries
+Note 8,Supplementary_Note_8/lle_removal.json,retained_indices proposals,Deletion control with rollback
+Note 3,Figure4/gerg_equilibrium_conditioning.csv,point sigma_max sigma_2 sigma_3 sigma_min condition_number residual_norm max_jacobian_fd_error,Pressure-scaled equilibrium Jacobian at the two coexistence coordinates
+Note 3,Figure4/gerg_support_contact.csv,phase supports max_library_contact_deficit_mol_m3,Finite-library contact on each GERG branch
+Note 3,Figure4/gerg_partition_error_decomposition.csv,phase component local_gradient_composition_error coordinate_displacement_contribution total_composition_error,Local gradient and coexistence displacement contributions
+Note 4 / Supplementary Table 10,Figure5/accepted_PR_equilibrium_checks.csv,first_injection_s states_reaching_35_iterations max_flash_iterations max_log_fugacity_residual max_component_mole_balance_residual min_dimensionless_TPD_found states_below_TPD_threshold,Both injection schedules at manuscript precision
+Note 4 / Supplementary Table 10,Figure5/accepted_PR_equilibrium_states.csv,schedule accepted_step cell phase iterations rf rz tpd_min,"Accepted-state inputs, returned compositions and equilibrium diagnostics for both schedules"
+Note 4,FlowTiming/first_use_complete.json,raw_draws raw_s first_use_wall_s,First-use elapsed times with the complete cloud
+Note 4,FlowTiming/first_use_prefix.json,raw_draws raw_s first_use_wall_s,First-use elapsed times with early termination of candidate sampling
+Note 4,FlowTiming/selected_scale_accuracy.csv,cell_time_states pressure_MAE_Pa overall_composition_MAE saturation_MAE,Trajectory accuracy at the selected smoothing scale
+Supplementary Table 12,Supplementary_Note_6/component_constants.csv,critical_temperature_K critical_pressure_MPa acentric_factor,Pure-component inputs to the six-component PR model
+Supplementary Table 3,model_parameters.csv,branch_0 branch_1 tau_0 tau_1 shared_offset,"Branch support counts, smoothing scales and common pressure offset"
+Supplementary Table 6,Supplementary_Note_3/branch_summary.csv,case branch n concentration_rel_mean,Flow-branch relative vector errors
+Supplementary Table 9,Figure5/pr_phase_events.csv,cell accepted_step time_s from_phase to_phase,Phase transitions in each cell on the primary schedule
+Supplementary Table 2,Supplementary_Tables/Table_02.csv,M delta_max smoothing_bound potential_bound max_measured,Symmetric liquid potential bound
+Supplementary Table 3,Supplementary_Tables/Table_03.csv,system library selected tau_0 tau_1 shared_offset gap_tolerance,Input libraries and phase parameters
+Supplementary Table 4,Supplementary_Tables/Table_04.csv,total branch0 branch1 x_MAE y_MAE mean_abs_deficit_difference mean_abs_competition_gap_Pa,Binary midpoint coexistence
+Supplementary Table 5,Supplementary_Tables/Table_05.csv,phase observable states mean p95 maximum,Nonisothermal PR branch and endpoint errors
+Supplementary Table 6,Supplementary_Tables/Table_06.csv,branch relative_vector_mean CH4_MAE CO2_MAE nC4_MAE,Flow component densities
+Supplementary Table 7,Supplementary_Tables/Table_07.csv,component liquid_mean liquid_max vapor_mean vapor_max,GERG phase composition errors
+Supplementary Table 8,Supplementary_Tables/Table_08.csv,component feed reference_liquid mage_liquid reference_vapor mage_vapor,GERG and MAGE tie lines
+Supplementary Table 9,Supplementary_Tables/Table_09.csv,cell from_phase to_phase accepted_step time_h,Ternary phase events
+Supplementary Table 10,Supplementary_Tables/Table_10.csv,first_injection_s accepted_steps cell_time_states matching_labels matching_events mean_pressure_error mean_component_error max_component_error mean_saturation_error mage_max_scaled_residual mage_max_relative_mass_imbalance MAGE_branch_evaluations pr_max_scaled_residual pr_max_relative_mass_imbalance executed_PR_flashes cells accepted_states liquid_states two_phase_states vapour_states states_reaching_35_iterations max_flash_iterations max_log_fugacity_residual max_component_mole_balance_residual min_dimensionless_TPD_found states_below_TPD_threshold TPD_threshold trial_compositions,Ternary flow and PR equilibrium checks
+Supplementary Table 11,Supplementary_Tables/Table_11.csv,sample tie_lines feeds matches beta_MAE liquid_H2_MAE max_pressure_residual_Pa,Hydrogen–brine equilibrium
+Supplementary Table 12,Supplementary_Tables/Table_12.csv,component critical_temperature_K critical_pressure_MPa acentric_factor,Six-component constants
+Supplementary Table 13,Supplementary_Tables/Table_13.csv,method median_us min_us max_us,Six-component timings
+Supplementary Table 14,Supplementary_Tables/Table_14.csv,dim phase phi_MAE gradient_rel_mean,Isometric embedding

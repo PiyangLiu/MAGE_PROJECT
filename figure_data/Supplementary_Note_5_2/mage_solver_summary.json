@@ -1,0 +1,17 @@
+{
+  "runtime_s": 4.639447450637817,
+  "accepted_steps": 93,
+  "online_local_flash_calls": 0,
+  "online_TPD_calls": 0,
+  "online_explicit_phase_switches": 0,
+  "online_MAGE_branch_state_evaluations": 27090,
+  "global_residual_evaluations": 2055,
+  "offline_PR_flash_calls": 9,
+  "offline_PR_EOS_evaluations": 378,
+  "max_scaled_residual": 1.4695539152135447e-07,
+  "max_component_relative_mass_balance_error": 2.8144620506064247e-13,
+  "phase_events": 24,
+  "optimizer_tolerance": 1e-11,
+  "residual_acceptance_tolerance": 1e-06,
+  "max_nfev_per_step": 5000
+}

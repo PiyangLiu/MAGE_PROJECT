@@ -1,0 +1,135 @@
+{
+  "benchmark": "six-component 300 K noncritical grand-canonical PR EOS inversion",
+  "components": [
+    "CH4",
+    "C2H6",
+    "C3H8",
+    "nC4",
+    "nC5",
+    "nC6"
+  ],
+  "N": 6,
+  "n_heldout": 1000,
+  "phase_agreement_counts": {
+    "PR_warm": 1000,
+    "PR_cold": 1000,
+    "PR_analytic_warm": 1000,
+    "PR_analytic_cold": 1000,
+    "MAGE": 1000
+  },
+  "reference_stable_liquid_count": 499,
+  "reference_stable_vapor_count": 501,
+  "min_absolute_phase_pressure_margin_MPa": 0.06927317510939436,
+  "liquid_Z_range": [
+    0.0733347446052369,
+    0.11611060212824129
+  ],
+  "vapor_Z_range": [
+    0.887336824623863,
+    0.9119763801276375
+  ],
+  "PR_warm_vs_independent_Python_reference": {
+    "pressure_relative_mean": 2.1605719401489737e-11,
+    "pressure_relative_max": 4.348751534644067e-10,
+    "component_density_relative_mean": 4.580696684004389e-12,
+    "component_density_relative_max": 9.308680764036326e-11,
+    "compressibility_Z_absolute_max": 4.221087368527776e-11
+  },
+  "PR_cold_vs_independent_Python_reference": {
+    "pressure_relative_mean": 2.724882029578604e-11,
+    "pressure_relative_max": 4.754690614967082e-10,
+    "component_density_relative_mean": 4.958421347846385e-12,
+    "component_density_relative_max": 9.025854545431324e-11,
+    "compressibility_Z_absolute_max": 3.820452287861542e-11
+  },
+  "PR_analytic_warm_vs_Python_reference": {
+    "pressure_relative_mean": 1.458560174283263e-11,
+    "pressure_relative_max": 4.943571558867664e-10,
+    "component_density_relative_mean": 1.5412105461965964e-12,
+    "component_density_relative_max": 6.27341904583472e-11,
+    "compressibility_Z_absolute_max": 3.8921518785706155e-11
+  },
+  "PR_analytic_cold_vs_Python_reference": {
+    "pressure_relative_mean": 1.3209954959086922e-11,
+    "pressure_relative_max": 5.031517997361655e-10,
+    "component_density_relative_mean": 6.330910963970005e-13,
+    "component_density_relative_max": 6.253507482856726e-11,
+    "compressibility_Z_absolute_max": 3.830004369209661e-11
+  },
+  "MAGE_vs_independent_Python_PR_reference": {
+    "pressure_relative_mean": 0.00016548784462690934,
+    "pressure_relative_max": 0.0005864631677738873,
+    "component_density_relative_mean": 0.0037773371304183592,
+    "component_density_relative_max": 0.055030590234794376,
+    "compressibility_Z_absolute_max": 0.007900319711081738
+  },
+  "PR_max_chemical_potential_residual": 4.984013202147253e-11,
+  "PR_analytic_total_Newton_steps_per_query": {
+    "median": 7.0,
+    "min": 4,
+    "max": 8
+  },
+  "PR_analytic_total_EOS_evaluations_per_query": {
+    "median": 16.0,
+    "min": 10,
+    "max": 18
+  },
+  "PR_fd_total_EOS_evaluations_per_query": {
+    "median": 58.0,
+    "min": 34,
+    "max": 66
+  },
+  "PR_analytic_cold_EOS_evaluations_median": 14.0,
+  "MAGE_supports_per_phase": 60,
+  "five_repeats_us_per_query": {
+    "PR_analytic_warm": [
+      5.972463334910572,
+      5.88010666736712,
+      5.883966665714979,
+      5.873066660327216,
+      5.876953333305816
+    ],
+    "PR_analytic_cold": [
+      5.73938333739837,
+      5.985336665374537,
+      5.577010001676778,
+      5.5746533287068205,
+      5.763883329927921
+    ],
+    "PR_fd_warm": [
+      14.376276669402918,
+      14.240203332155943,
+      14.259810000658035,
+      14.237623335793614,
+      14.493863331153989
+    ],
+    "PR_fd_cold": [
+      13.809053335959712,
+      13.487836664232116,
+      13.050259998999536,
+      13.310416671447456,
+      13.303710000279048
+    ],
+    "MAGE_direct": [
+      0.5166866661359867,
+      0.5123833349595467,
+      0.6143666648616394,
+      0.5168033298105001,
+      0.5190899983669321
+    ]
+  },
+  "median_us_per_query": {
+    "PR_analytic_warm": 5.88010666736712,
+    "PR_analytic_cold": 5.73938333739837,
+    "PR_fd_warm": 14.259810000658035,
+    "PR_fd_cold": 13.310416671447456,
+    "MAGE_direct": 0.5168033298105001
+  },
+  "speedup_MAGE_vs_fastest_PR": 11.105546358423947,
+  "host": "Windows-10-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+  "compiler": "clang version 18.1.6 (https://github.com/ziglang/zig-bootstrap 98bc6bf4fc4009888d33941daf6b600d20a42a56)",
+  "batches_per_repeat": 30,
+  "warmup_passes_per_method": 7,
+  "query_domain": "two-parameter noncritical chemical-potential manifold at 300 K"
+}

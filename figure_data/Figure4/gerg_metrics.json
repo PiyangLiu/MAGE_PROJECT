@@ -1,0 +1,75 @@
+{
+  "state_count": 5000,
+  "total_support_count": 4990,
+  "support_count_by_branch": [
+    2502,
+    2488
+  ],
+  "component_order": [
+    "CO2",
+    "CH4",
+    "nC4"
+  ],
+  "phase_match_count": 5000,
+  "phase_agreement": 1.0,
+  "phase_mismatch_count": 0,
+  "strict_MAGE_KKT_closure_count": 5000,
+  "phase_match_and_strict_closure_count": 5000,
+  "composition_closure_max": 4.9984349992371335e-11,
+  "independent_composition_closure_max": 4.998423897006887e-11,
+  "independent_pressure_closure_max_Pa": 0.0004976335912942886,
+  "independent_active_pressure_error_max_Pa": 0.0004976335912942886,
+  "independent_dual_feasibility_max_Pa": 0.0004976335912942886,
+  "pressure_closure_max_Pa": 0.0004976354539394379,
+  "dual_feasibility_max_Pa": 0.0004976354539394379,
+  "composition_tolerance": 1e-10,
+  "pressure_tolerance_Pa": 0.001,
+  "two_phase_beta_MAE": 0.00303115529455871,
+  "two_phase_beta_max_absolute_error": 0.2625638642642687,
+  "reference_two_phase_count": 3963,
+  "phase_composition_MAE": {
+    "liquid": {
+      "CO2": 0.0025593846230110868,
+      "CH4": 0.0012294151015275973,
+      "nC4": 0.0027893437899907353
+    },
+    "vapor": {
+      "CO2": 0.0008663703038497971,
+      "CH4": 0.000804747822100511,
+      "nC4": 0.0006703362837037833
+    }
+  },
+  "phase_composition_max_absolute_error": {
+    "liquid": {
+      "CO2": 0.16783524770476727,
+      "CH4": 0.03798203996370831,
+      "nC4": 0.20581728766847562
+    },
+    "vapor": {
+      "CO2": 0.01917518009341712,
+      "CH4": 0.009745804747070597,
+      "nC4": 0.023613301795373354
+    }
+  },
+  "tau_by_branch": [
+    1.7031798263308553,
+    1.7183361579946896
+  ],
+  "shared_additive_offset": 19.221485151647165,
+  "prediction_time_s": 200.3049440383911,
+  "auxiliary_classifier": false,
+  "reference_used_in_MAGE_solve": false,
+  "phase_rule": "smooth MAGE generating potentials and nonnegative KKT multipliers",
+  "numerical_coalescence_composition_tolerance": 0.0001,
+  "numerical_coalescence_relative_density_tolerance": 0.0001,
+  "test_sampling": "iid",
+  "data_role": "Figure 4 independent sample",
+  "sample_rejection_count": 0,
+  "model_sha256": "9d60bec16236414f98e4c97989c11255ae16f455a060d6540d66db2453c6f92c",
+  "states_sha256": "07559fc2d2ccae4df7474cc1684f8b9f460d16d24679c486687e37f2f2015001",
+  "model_unchanged_during_run": true,
+  "binary_phase_labels": [
+    "single-phase",
+    "two-phase"
+  ]
+}

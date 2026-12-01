@@ -1,0 +1,18 @@
+{
+  "runtime_s": 14.647406816482544,
+  "accepted_steps": 93,
+  "preprocessing_flash_calls": 9,
+  "preprocessing_PR_EOS_evaluations": 369,
+  "online_local_flash_requests_in_global_residual": 96906,
+  "online_executed_local_flash_calls_with_exact_cache": 22022,
+  "online_PR_EOS_evaluations": 438680,
+  "global_residual_evaluations": 16151,
+  "exact_flash_cache_hits": 75442,
+  "mean_flash_iterations": 8.254505015659753,
+  "max_scaled_residual": 7.426557023867038e-09,
+  "max_component_relative_mass_balance_error": 5.557633635087258e-09,
+  "phase_events": 24,
+  "optimizer_tolerance": 1e-11,
+  "residual_acceptance_tolerance": 1e-06,
+  "max_nfev_per_step": 5000
+}

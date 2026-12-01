@@ -1,0 +1,15 @@
+case,dataset,states,matching_labels,passed_physical_checks,physical_check
+binary,confirmation,2000,2000,2000,ordered coexistence endpoints and both branch pressures
+noniso,confirmation,2000,2000,2000,ordered coexistence endpoints and both branch pressures
+lle,confirmation,2000,2000,2000,ordered coexistence endpoints and both branch pressures
+brine,confirmation,3584,3584,3584,pressure and composition
+brine,mixed,1792,1792,1792,pressure and composition
+brine,paper,3584,3584,3584,pressure and composition
+six,confirmation,1000,1000,,prescribed chemical potentials
+binary,coexistence grid,44,,44,ordered coexistence endpoints and both branch pressures
+noniso,coexistence grid,18204,,18204,ordered coexistence endpoints and both branch pressures
+gerg,random,5000,5000,5000,single/two-phase KKT
+flow,primary,552,552,,cell phase labels
+flow,primary time steps,92,,92,both global scaled residuals
+flow,alternate,558,558,,cell phase labels
+flow,alternate time steps,93,,93,both global scaled residuals
