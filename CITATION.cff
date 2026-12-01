@@ -14,6 +14,6 @@ authors:
   - family-names: Yao
     given-names: Jun
 abstract: "Python implementations and frozen finite-support Massieu representations for reproducing the equilibrium benchmarks, supplementary analyses and fully implicit ternary flow results associated with arXiv:2611.35026."
-repository-code: "[https://github.com/PiyangLiu/MAGE_NC]"
+repository-code: "[https://github.com/PiyangLiu/MAGE_PROJECT]"
 url: "https://arxiv.org/abs/2611.35026"
 license: MIT
